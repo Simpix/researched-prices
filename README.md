@@ -13,6 +13,54 @@ The always-current version lives at [researched.xyz/en/vps](https://researched.x
 
 This is a curated list, not the whole market. Providers were selected mostly for relevance to Russian-speaking buyers. Hetzner, DigitalOcean, Contabo and RackNerd are not included (see [Caveats](#caveats)).
 
+
+## Promo codes
+
+Verified discount codes for the proxy services and antidetect browsers in this dataset (40 codes, checked 2026-10-06). They are researched.xyz partner codes: enter the code at the provider checkout to get the stated discount. Live list: [researched.xyz/en/promo](https://researched.xyz/en/promo). Machine-readable: [](data/promo-codes.csv), also on [Hugging Face](https://huggingface.co/datasets/researchedxyz/proxy-and-antidetect-promo-codes-2026) and [Kaggle](https://www.kaggle.com/datasets/researchedxyz/proxy-and-antidetect-promo-codes-2026).
+
+| Service | Category | Promo code | Discount |
+|---|---|---|---|
+| [AdsPower](https://researched.xyz/en/promo/adspower) | Antidetect browser | `researched` | Discount -25% on all plans |
+| [AntBrowser](https://researched.xyz/en/promo/antbrowser) | Antidetect browser | `ResearchedXYZ` | With promo code you get free access to antidetect for 7 days |
+| [BitBrowser](https://researched.xyz/en/promo/bitbrowser) | Antidetect browser | `researchedxyz` | Discount -10% on all plans |
+| [Dolphin Anty](https://researched.xyz/en/promo/dolphin-anty) | Antidetect browser | `researched` | Discount -20% on all plans |
+| [GeeLark](https://researched.xyz/en/promo/geelark) | Antidetect browser | `researched` | Discount -25% on all plans |
+| [GoLogin](https://researched.xyz/en/promo/gologin) | Antidetect browser | `RDXGL` | Discount -50% on first payment |
+| [Indigo](https://researched.xyz/en/promo/indigo) | Antidetect browser | `researched` | 50% cashback returned to balance with promo code |
+| [Kameleo](https://researched.xyz/en/promo/kameleo) | Antidetect browser | `researchedxyz` | Discount -40% on annual plans |
+| [Linken Sphere](https://researched.xyz/en/promo/linken-sphere) | Antidetect browser | `researchedxyz` | Discount -20% on first payment |
+| [MoreLogin](https://researched.xyz/en/promo/morelogin) | Antidetect browser | `researchedxyz` | With promo code you get -15% discount and 50 free profiles for 2 weeks |
+| [Multilogin](https://researched.xyz/en/promo/multilogin) | Antidetect browser | `researchedxyz` | Discount -30% on first 3 months |
+| [Octo Browser](https://researched.xyz/en/promo/octo-browser) | Antidetect browser | `RESEARCHED` | With promo code you get 10 free profiles for 4 days |
+| [swSpyBrowser](https://researched.xyz/en/promo/swspybrowser) | Antidetect browser | `researchedxyz203` | Discount -5% on all plans |
+| [Undetectable](https://researched.xyz/en/promo/undetectable) | Antidetect browser | `RESEARCHEDXYZ20` | Discount -20% on all plans |
+| [Asocks](https://researched.xyz/en/promo/asocks) | Proxy (residential, mobile) | `RESEARCH` | 3 GB of free traffic for test. No payment required |
+| [AstroProxy](https://researched.xyz/en/promo/astroproxy) | Proxy (residential, mobile) | `researchedxyz` | Discount -7% on all proxy types |
+| [BeeProxies](https://researched.xyz/en/promo/beeproxies) | Proxy (residential) | `RESEARCHEDXYZ` | Discount -7% on all proxy types |
+| [Frigate-Proxy](https://researched.xyz/en/promo/frigate-proxy) | Proxy (static, mobile, shared) | `researchedxyz` | Discount -10% on all proxy types |
+| [Geonix (Proxy-Sale)](https://researched.xyz/en/promo/proxy-sale) | Proxy (static, residential, mobile) | `RESEARCHEDXYZ` | Discount -15% on IPv4, IPv6 and ISP proxies and -10% on residential proxies |
+| [IPRoyal](https://researched.xyz/en/promo/iproyal) | Proxy (static, residential, mobile) | `researchedxyz10` | Discount -10% on all proxy types |
+| [LTEBoost](https://researched.xyz/en/promo/lteboost) | Proxy (residential, mobile, shared) | `researchedxyz` | Discount -5% on all proxy types |
+| [MangoProxy](https://researched.xyz/en/promo/mangoproxy) | Proxy (static, residential, mobile) | `RESEARCHED` | Special price $2/GB for 100-500GB purchase (-60% off base rate) |
+| [Mobileproxy.space](https://researched.xyz/en/promo/mobileproxy) | Proxy (residential, mobile) | `researchedxyz` | Discount -20% on all proxy types |
+| [NodeMaven](https://researched.xyz/en/promo/nodemaven) | Proxy (static, residential, mobile) | `RESEARCHEDXYZ50` | Discount -50% on any package purchase, except trial |
+| [Proxy-Seller](https://researched.xyz/en/promo/proxy-seller) | Proxy (static, residential, mobile, shared) | `researched` | Discount -15% on IPv4, IPv6 and ISP proxies and -10% on residential and mobile proxies |
+| [Proxy-Solutions](https://researched.xyz/en/promo/proxy-solutions) | Proxy (static, mobile) | `researched` | Discount -5% on all proxy types |
+| [Proxy.House](https://researched.xyz/en/promo/proxy-house) | Proxy (static, shared) | `researchedxyz` | Discount -15% on all proxy types |
+| [Proxy.Market](https://researched.xyz/en/promo/proxy-market) | Proxy (static, residential, mobile, shared) | `researchedxyz` | Discount -5% on all proxy types |
+| [Proxy6](https://researched.xyz/en/promo/proxy6) | Proxy (static, shared) | `researchedxyz` | Discount -5% on all proxy types |
+| [Proxyline](https://researched.xyz/en/promo/proxyline) | Proxy (static, shared) | `researchedxyz` | Discount -10% on all proxy types |
+| [Proxyma](https://researched.xyz/en/promo/proxyma) | Proxy (static, residential) | `researchedxyz` | Discount -15% on all proxy types |
+| [Proxys.io](https://researched.xyz/en/promo/proxys-io) | Proxy (static, residential, mobile, shared) | `researchedxyz` | Discount -15% on all proxy types, only 50 activations |
+| [ProxyShard](https://researched.xyz/en/promo/proxyshard) | Proxy (static, residential) | `researchedxyz` | Discount -15% on all proxy types |
+| [ProxySoxy](https://researched.xyz/en/promo/proxysoxy) | Proxy (shared) | `researchedxyz` | Discount -10% on all proxy types |
+| [ProxyStore](https://researched.xyz/en/promo/proxystore) | Proxy (static, residential, mobile) | `researchedxyz` | Discount -10% on all proxy types |
+| [ProxyWhite](https://researched.xyz/en/promo/proxywhite) | Proxy (static, residential, mobile, shared) | `researchedxyz` | Discount -10% on all proxy types |
+| [Proxywing](https://researched.xyz/en/promo/proxywing) | Proxy (static, residential, mobile) | `researched` | Discount -10% on all proxy types |
+| [SpaceProxy](https://researched.xyz/en/promo/spaceproxy) | Proxy (static, shared) | `researchedxyz` | Discount -10% on all proxy types |
+| [SX.org](https://researched.xyz/en/promo/sx) | Proxy (residential, mobile) | `RESEARCHED` | 3 GB of free traffic for test. No payment required |
+| [YouProxy](https://researched.xyz/en/promo/youproxy) | Proxy (static, mobile) | `RESEARCHEDXYZ` | Discount -15% on all proxy types |
+
 ## Headline numbers
 
 The VPS figures below count the 603 offers of the source list (the site's `/vps` cards: plans with the same provider, vCPU, CPU share, CPU frequency, RAM, disk, traffic, port speed and price are one offer). The CSV has one row per plan and country and no offer id, and it does not export CPU frequency or traffic notes. Collapsing its rows on provider, specs and price gives 569 combinations, so medians computed from the CSV differ slightly from the ones below (snippet in the next section).
