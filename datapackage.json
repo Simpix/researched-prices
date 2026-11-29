@@ -1,10 +1,10 @@
 {
   "profile": "tabular-data-package",
   "name": "researched-prices",
-  "title": "VPS and proxy list prices by country, 2026-10 snapshot",
-  "description": "Public list prices of VPS/VDS hosting (603 offers, 25 providers, 32 countries) and paid proxies (455 rows, 31 brands), taken from providers' own pricing pages between 2026-08-30 and 2026-09-24. RUB and EUR converted to USD at a fixed Bank of Russia snapshot dated 2026-09-24. Curated list, mostly providers relevant to Russian-speaking buyers.",
-  "version": "2026.10.1",
-  "created": "2026-10-09T00:00:00Z",
+  "title": "VPS and proxy list prices by country, 2026-11 snapshot",
+  "description": "Public list prices of VPS/VDS hosting (573 offers, 25 providers, 33 countries) and paid proxies (469 rows, 31 brands), taken from providers' own pricing pages between 2026-08-30 and 2026-11-29. RUB and EUR converted to USD at a fixed Bank of Russia snapshot dated 2026-09-24. Curated list, mostly providers relevant to Russian-speaking buyers.",
+  "version": "2026.11",
+  "created": "2026-11-29T00:00:00Z",
   "homepage": "https://researched.xyz/en/vps",
   "keywords": [
     "vps",
@@ -45,12 +45,12 @@
       "path": "data/vps-plans.csv",
       "profile": "tabular-data-resource",
       "title": "VPS plans by country",
-      "description": "One row per VPS plan and country. 1,686 rows from 603 offers; the file has no offer id, so rows are not offers.",
+      "description": "One row per VPS plan and country. 1,572 rows from 573 offers; the file has no offer id, so rows are not offers.",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 219244,
-      "hash": "sha256:397f1795a209db7e4392aaa749034724302285e987413deca66d8939525934a3",
+      "bytes": 200488,
+      "hash": "sha256:52e0f07f459649d3b0fd1b1d809cfbbf683e64d354ebd7474d45c0533a46e9c2",
       "dialect": {
         "delimiter": ",",
         "header": true
@@ -146,7 +146,7 @@
           {
             "name": "Price (original)",
             "type": "number",
-            "description": "Monthly price in the provider's currency, as published. Beget publishes a daily price; its 11 rows show 30 times that price.",
+            "description": "Monthly price in the provider's currency, as published. Beget publishes a daily price; its 7 rows show 30 times that price.",
             "constraints": {
               "required": true
             }
@@ -218,8 +218,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 57571,
-      "hash": "sha256:75db3f0d178708aca882863eb9cd9e86b5e8800a6e16bf3b511056abe833988c",
+      "bytes": 58974,
+      "hash": "sha256:b67cfca2f22735f5c2df78a75e979526e4ec5e254e4f36f9ca3d4f11b9f74714",
       "dialect": {
         "delimiter": ",",
         "header": true

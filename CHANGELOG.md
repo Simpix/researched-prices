@@ -2,6 +2,20 @@
 
 Published files are not edited after release. A correction ships as a new release and is listed here.
 
+## v2026.11 - 2026-11-29
+
+The catalog re-checked in November 2026. Same files and columns as v2026.10.1; prices, plans and dates follow the current site.
+
+- `data/vps-plans.csv`: 1,572 rows (573 offers, 25 providers, 33 countries; 535 distinct provider/spec/price combinations). Prices observed 2026-11-28 for 19 providers, 2026-11-28 and 2026-11-29 for Zomro, 2026-11-29 for WAICORE, 2026-11-17 to 2026-11-29 for HOSTKEY; Selectel (2026-09-22), 1cent.host and REG.RU (2026-08-30) were not re-checked.
+- `data/proxy-prices.csv`: 469 rows (86 product lines, 31 brands, 4 proxy types; 403 country-level rows). 83 product lines observed 2026-11-28, 3 still dated 2026-09-24. The same three product lines without a published price are still absent (Proxy.Market mobile, Proxy.Market shared mobile, Frigate-Proxy shared mobile).
+- `data/promo-codes.csv`: brand name spelled "ProxyWing" (was "Proxywing"); the 40 codes and their check date (2026-10-06) are unchanged.
+- RUB and EUR still converted at the Bank of Russia snapshot of 2026-09-24 (84.3969 RUB per USD, 1.1463 USD per EUR), so price changes between releases come from the providers, not from exchange rates.
+- `datapackage.json`, Kaggle metadata, `README.md`, `CITATION.cff`, `.zenodo.json`: counts, examples, dates and checksums updated.
+
+## v2026.10.2 - 2026-10-09
+
+Same prices as v2026.10.1. Country names unified across both files (United States, Czechia, United Arab Emirates). `data/promo-codes.csv` and the promo-code table in `README.md` were added after this release.
+
 ## v2026.10.1 - 2026-10-09
 
 Readable columns, English locations, source URL fixes. No price, date or provider changed.
