@@ -16,7 +16,7 @@ This is a curated list, not the whole market. Providers were selected mostly for
 
 ## Promo codes
 
-Verified discount codes for the proxy services and antidetect browsers in this dataset (39 codes, last re-checked 2026-12-24; per-code check dates are in `data/promo-codes.csv`). They are researched.xyz partner codes: enter the code at the provider checkout to get the stated discount. Live list: [researched.xyz/en/promo](https://researched.xyz/en/promo). Machine-readable: [data/promo-codes.csv](data/promo-codes.csv), also on [Hugging Face](https://huggingface.co/datasets/researchedxyz/proxy-and-antidetect-promo-codes-2026) and [Kaggle](https://www.kaggle.com/datasets/researchedxyz/proxy-and-antidetect-promo-codes-2026).
+Verified discount codes for the proxy services and antidetect browsers in this dataset (38 codes, last re-checked 2026-12-24; per-code check dates are in `data/promo-codes.csv`). They are researched.xyz partner codes: enter the code at the provider checkout to get the stated discount. Live list: [researched.xyz/en/promo](https://researched.xyz/en/promo). Machine-readable: [data/promo-codes.csv](data/promo-codes.csv), also on [Hugging Face](https://huggingface.co/datasets/researchedxyz/proxy-and-antidetect-promo-codes-2026) and [Kaggle](https://www.kaggle.com/datasets/researchedxyz/proxy-and-antidetect-promo-codes-2026).
 
 | Service | Category | Promo code | Discount |
 |---|---|---|---|
@@ -31,7 +31,6 @@ Verified discount codes for the proxy services and antidetect browsers in this d
 | [MoreLogin](https://researched.xyz/en/promo/morelogin) | Antidetect browser | `researchedxyz` | With promo code you get -15% discount and 50 free profiles for 2 weeks |
 | [Multilogin](https://researched.xyz/en/promo/multilogin) | Antidetect browser | `researchedxyz` | Discount -30% on first 3 months |
 | [Octo Browser](https://researched.xyz/en/promo/octo-browser) | Antidetect browser | `RESEARCHED` | With promo code you get 10 free profiles for 4 days |
-| [swSpyBrowser](https://researched.xyz/en/promo/swspybrowser) | Antidetect browser | `researchedxyz203` | Discount -5% on all plans |
 | [Undetectable](https://researched.xyz/en/promo/undetectable) | Antidetect browser | `RESEARCHEDXYZ20` | Discount -20% on all plans |
 | [Asocks](https://researched.xyz/en/promo/asocks) | Proxy (residential, mobile) | `RESEARCH` | 3 GB of free traffic for test. No payment required |
 | [AstroProxy](https://researched.xyz/en/promo/astroproxy) | Proxy (residential, mobile) | `researchedxyz` | Discount -7% on all proxy types |
