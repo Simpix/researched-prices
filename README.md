@@ -16,7 +16,7 @@ This is a curated list, not the whole market. Providers were selected mostly for
 
 ## Promo codes
 
-Verified discount codes for the proxy services and antidetect browsers in this dataset (40 codes, checked 2026-10-06). They are researched.xyz partner codes: enter the code at the provider checkout to get the stated discount. Live list: [researched.xyz/en/promo](https://researched.xyz/en/promo). Machine-readable: [data/promo-codes.csv](data/promo-codes.csv), also on [Hugging Face](https://huggingface.co/datasets/researchedxyz/proxy-and-antidetect-promo-codes-2026) and [Kaggle](https://www.kaggle.com/datasets/researchedxyz/proxy-and-antidetect-promo-codes-2026).
+Verified discount codes for the proxy services and antidetect browsers in this dataset (39 codes, last re-checked 2026-12-24; per-code check dates are in `data/promo-codes.csv`). They are researched.xyz partner codes: enter the code at the provider checkout to get the stated discount. Live list: [researched.xyz/en/promo](https://researched.xyz/en/promo). Machine-readable: [data/promo-codes.csv](data/promo-codes.csv), also on [Hugging Face](https://huggingface.co/datasets/researchedxyz/proxy-and-antidetect-promo-codes-2026) and [Kaggle](https://www.kaggle.com/datasets/researchedxyz/proxy-and-antidetect-promo-codes-2026).
 
 | Service | Category | Promo code | Discount |
 |---|---|---|---|
@@ -26,7 +26,6 @@ Verified discount codes for the proxy services and antidetect browsers in this d
 | [Dolphin Anty](https://researched.xyz/en/promo/dolphin-anty) | Antidetect browser | `researched` | Discount -20% on all plans |
 | [GeeLark](https://researched.xyz/en/promo/geelark) | Antidetect browser | `researched` | Discount -25% on all plans |
 | [GoLogin](https://researched.xyz/en/promo/gologin) | Antidetect browser | `RDXGL` | Discount -50% on first payment |
-| [Indigo](https://researched.xyz/en/promo/indigo) | Antidetect browser | `researched` | 50% cashback returned to balance with promo code |
 | [Kameleo](https://researched.xyz/en/promo/kameleo) | Antidetect browser | `researchedxyz` | Discount -40% on annual plans |
 | [Linken Sphere](https://researched.xyz/en/promo/linken-sphere) | Antidetect browser | `researchedxyz` | Discount -20% on first payment |
 | [MoreLogin](https://researched.xyz/en/promo/morelogin) | Antidetect browser | `researchedxyz` | With promo code you get -15% discount and 50 free profiles for 2 weeks |
@@ -43,7 +42,7 @@ Verified discount codes for the proxy services and antidetect browsers in this d
 | [LTEBoost](https://researched.xyz/en/promo/lteboost) | Proxy (residential, mobile, shared) | `researchedxyz` | Discount -5% on all proxy types |
 | [MangoProxy](https://researched.xyz/en/promo/mangoproxy) | Proxy (static, residential, mobile) | `RESEARCHED` | Special price $2/GB for 100-500GB purchase (-60% off base rate) |
 | [Mobileproxy.space](https://researched.xyz/en/promo/mobileproxy) | Proxy (residential, mobile) | `researchedxyz` | Discount -20% on all proxy types |
-| [NodeMaven](https://researched.xyz/en/promo/nodemaven) | Proxy (static, residential, mobile) | `RESEARCHEDXYZ50` | Discount -50% on any package purchase, except trial |
+| [NodeMaven](https://researched.xyz/en/promo/nodemaven) | Proxy (static, residential, mobile) | `RESEARCHEDXYZ` | +2 GB of free traffic on proxy plans (residential, mobile, and ISP), except trial |
 | [Proxy-Seller](https://researched.xyz/en/promo/proxy-seller) | Proxy (static, residential, mobile, shared) | `researched` | Discount -15% on IPv4, IPv6 and ISP proxies and -10% on residential and mobile proxies |
 | [Proxy-Solutions](https://researched.xyz/en/promo/proxy-solutions) | Proxy (static, mobile) | `researched` | Discount -5% on all proxy types |
 | [Proxy.House](https://researched.xyz/en/promo/proxy-house) | Proxy (static, shared) | `researchedxyz` | Discount -15% on all proxy types |
@@ -52,11 +51,11 @@ Verified discount codes for the proxy services and antidetect browsers in this d
 | [Proxyline](https://researched.xyz/en/promo/proxyline) | Proxy (static, shared) | `researchedxyz` | Discount -10% on all proxy types |
 | [Proxyma](https://researched.xyz/en/promo/proxyma) | Proxy (static, residential) | `researchedxyz` | Discount -15% on all proxy types |
 | [Proxys.io](https://researched.xyz/en/promo/proxys-io) | Proxy (static, residential, mobile, shared) | `researchedxyz` | Discount -15% on all proxy types, only 50 activations |
-| [ProxyShard](https://researched.xyz/en/promo/proxyshard) | Proxy (static, residential) | `researchedxyz` | Discount -15% on all proxy types |
 | [ProxySoxy](https://researched.xyz/en/promo/proxysoxy) | Proxy (shared) | `researchedxyz` | Discount -10% on all proxy types |
 | [ProxyStore](https://researched.xyz/en/promo/proxystore) | Proxy (static, residential, mobile) | `researchedxyz` | Discount -10% on all proxy types |
 | [ProxyWhite](https://researched.xyz/en/promo/proxywhite) | Proxy (static, residential, mobile, shared) | `researchedxyz` | Discount -10% on all proxy types |
-| [ProxyWing](https://researched.xyz/en/promo/proxywing) | Proxy (static, residential, mobile) | `researched` | Discount -10% on all proxy types |
+| [ProxyWing](https://researched.xyz/en/promo/proxywing) | Proxy (static, residential, mobile) | `researched` | Discount -10% on all proxy types, except mobile proxies. Applies to first and recurring orders |
+| [ShardX (ProxyShard)](https://researched.xyz/en/promo/proxyshard) | Proxy (static, residential) | `researchedxyz` | Discount -15% on all proxy types |
 | [SpaceProxy](https://researched.xyz/en/promo/spaceproxy) | Proxy (static, shared) | `researchedxyz` | Discount -10% on all proxy types |
 | [SX.org](https://researched.xyz/en/promo/sx) | Proxy (residential, mobile) | `RESEARCHED` | 3 GB of free traffic for test. No payment required |
 | [YouProxy](https://researched.xyz/en/promo/youproxy) | Proxy (static, mobile) | `RESEARCHEDXYZ` | Discount -15% on all proxy types |
