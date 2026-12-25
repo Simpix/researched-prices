@@ -1,10 +1,10 @@
 {
   "profile": "tabular-data-package",
   "name": "researched-prices",
-  "title": "VPS and proxy list prices by country, 2026-11 snapshot",
-  "description": "Public list prices of VPS/VDS hosting (573 offers, 25 providers, 33 countries) and paid proxies (469 rows, 31 brands), taken from providers' own pricing pages between 2026-08-30 and 2026-11-29. RUB and EUR converted to USD at a fixed Bank of Russia snapshot dated 2026-09-24. Curated list, mostly providers relevant to Russian-speaking buyers.",
-  "version": "2026.11",
-  "created": "2026-11-29T00:00:00Z",
+  "title": "VPS and proxy list prices by country, 2026-12 snapshot",
+  "description": "Public list prices of VPS/VDS hosting (3,224 plan-country rows, 27 providers, 37 countries) and paid proxies (1,496 rows, 30 active brands, 124 countries), taken from providers' own pricing pages on 2026-12-24 and 2026-12-25. RUB and EUR converted to USD at a fixed Bank of Russia snapshot dated 2026-12-25.",
+  "version": "2026.12",
+  "created": "2026-12-25T00:00:00Z",
   "homepage": "https://researched.xyz/en/vps",
   "keywords": [
     "vps",
@@ -35,7 +35,7 @@
       "title": "Providers' public pricing pages (one URL per row in Pricing page)"
     },
     {
-      "title": "Bank of Russia daily exchange rates, 2026-09-24",
+      "title": "Bank of Russia daily exchange rates, 2026-12-25",
       "path": "https://www.cbr.ru/scripts/XML_daily.asp"
     }
   ],
@@ -45,12 +45,12 @@
       "path": "data/vps-plans.csv",
       "profile": "tabular-data-resource",
       "title": "VPS plans by country",
-      "description": "One row per VPS plan and country. 1,572 rows from 573 offers; the file has no offer id, so rows are not offers.",
+      "description": "One row per VPS plan and country. 3,224 rows across 27 providers and 37 countries (1,056 distinct provider/spec/price combinations).",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 200488,
-      "hash": "sha256:52e0f07f459649d3b0fd1b1d809cfbbf683e64d354ebd7474d45c0533a46e9c2",
+      "bytes": 423003,
+      "hash": "sha256:516ee779340143f38f78e2661daaf602d5a74b48c9e3b5e50e899d1112550c07",
       "dialect": {
         "delimiter": ",",
         "header": true
@@ -138,7 +138,7 @@
           {
             "name": "Price (USD/month)",
             "type": "number",
-            "description": "Monthly price in USD, 2 decimals. RUB and EUR converted at the fixed 2026-09-24 snapshot, USD as published, Beget's daily price multiplied by 30.",
+            "description": "Monthly price in USD, 2 decimals. RUB and EUR converted at the fixed 2026-12-25 Bank of Russia snapshot, USD as published.",
             "constraints": {
               "required": true
             }
@@ -218,8 +218,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 58974,
-      "hash": "sha256:b67cfca2f22735f5c2df78a75e979526e4ec5e254e4f36f9ca3d4f11b9f74714",
+      "bytes": 182583,
+      "hash": "sha256:44520baa546c3101e8b1a84b77ebe5a3f6775a61d741f4c7ae7557fc97727b24",
       "dialect": {
         "delimiter": ",",
         "header": true
@@ -293,7 +293,7 @@
           {
             "name": "Price (USD)",
             "type": "number",
-            "description": "Price from in USD, 2 decimals (RUB at the fixed 2026-09-24 snapshot).",
+            "description": "Price from in USD, 2 decimals (RUB at the fixed 2026-12-25 Bank of Russia snapshot).",
             "constraints": {
               "required": true
             }

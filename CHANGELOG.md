@@ -2,6 +2,15 @@
 
 Published files are not edited after release. A correction ships as a new release and is listed here.
 
+## v2026.12 - 2026-12-25
+
+Full per-country live re-check of all VPS and proxy providers for the interactive Price Atlas (`/atlas`). Same files and columns as v2026.10.1.
+
+- `data/vps-plans.csv`: 3,224 rows (1,056 distinct provider/spec/price combinations, 27 providers, 37 countries), all verified live on 2026-12-25. Expanded OVHcloud (1 to 19 countries), Cherry Servers (1 to 7), Spacecore (2 to 9), Cloud4box (9 to 12), Firstbyte (11 to 12, added Brazil), Aeza (8 to 10), Selectel (1 to 4, added Uzbekistan, Kazakhstan and Kenya), FirstVDS (1 to 3), Beget (1 to 2), Xorek (1 to 4), HOSTKEY (11 to 13, added Iceland), REG.RU (5 to 32), and added live Hetzner (4 countries) and Play2go (5 countries).
+- `data/proxy-prices.csv`: 1,496 rows (88 product lines, 30 active brands, 124 countries, 1,463 country-level rows). Expanded per-country calculators across Static DC/ISP (993 rows across 124 countries, up from 201 across 99), Mobile per-port (252 rows across 53 countries from 12 providers, up from 182 across 52 from 7), and Shared mobile ports (45 rows across 21 countries from 5 providers, up from 23 across 17 from 3). Added `Proxy.Monster` (DC, ISP, Residential), removed closed/dropped `Asocks` and `One Dash`, and updated SOAX residential to represent all 3 live geographic pricing tiers (United States $5.00, Brazil $3.75, Kenya $2.00). Anti-bot-gated `Frigate-Proxy` and `BeeProxies` keep their verified 2026-12-24 prices.
+- RUB and EUR converted to USD at the Bank of Russia snapshot of 2026-12-25 (82.0458 RUB per USD, 1.0678 USD per EUR).
+- `datapackage.json`, `README.md`, `CITATION.cff`, `.zenodo.json`: counts, examples, dates and SHA-256 checksums updated.
+
 ## v2026.11 - 2026-11-29
 
 The catalog re-checked in November 2026. Same files and columns as v2026.10.1; prices, plans and dates follow the current site.
