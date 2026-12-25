@@ -16,7 +16,7 @@ This is a curated list, not the whole market. Providers were selected mostly for
 
 ## Promo codes
 
-Verified discount codes for the proxy services and antidetect browsers in this dataset (33 codes, last re-checked 2026-12-25; per-code check dates are in `data/promo-codes.csv`). They are researched.xyz partner codes: enter the code at the provider checkout to get the stated discount. Live list: [researched.xyz/en/promo](https://researched.xyz/en/promo). Machine-readable: [data/promo-codes.csv](data/promo-codes.csv), also on [Hugging Face](https://huggingface.co/datasets/researchedxyz/proxy-and-antidetect-promo-codes-2026) and [Kaggle](https://www.kaggle.com/datasets/researchedxyz/proxy-and-antidetect-promo-codes-2026).
+Verified discount codes for the proxy services and antidetect browsers in this dataset (34 codes, last re-checked 2026-12-25; per-code check dates are in `data/promo-codes.csv`). They are researched.xyz partner codes: enter the code at the provider checkout to get the stated discount. Live list: [researched.xyz/en/promo](https://researched.xyz/en/promo). Machine-readable: [data/promo-codes.csv](data/promo-codes.csv), also on [Hugging Face](https://huggingface.co/datasets/researchedxyz/proxy-and-antidetect-promo-codes-2026) and [Kaggle](https://www.kaggle.com/datasets/researchedxyz/proxy-and-antidetect-promo-codes-2026).
 
 | Service | Category | Promo code | Discount |
 |---|---|---|---|
@@ -43,6 +43,7 @@ Verified discount codes for the proxy services and antidetect browsers in this d
 | [Proxy-Solutions](https://researched.xyz/en/promo/proxy-solutions) | Proxy (static, mobile) | `researchedxyz` | Discount -5% on all proxy types |
 | [Proxy.House](https://researched.xyz/en/promo/proxy-house) | Proxy (static, shared) | `researchedxyz` | Discount -15% on all proxy types |
 | [Proxy.Market](https://researched.xyz/en/promo/proxy-market) | Proxy (static, residential, mobile, shared) | `researchedxyz` | Discount -5% on all proxy types |
+| [proxy.monster](https://researched.xyz/en/promo/proxy-monster) | Proxy (static, residential) | `RESEARCHED10` | Discount -10% on all proxy types on the first order |
 | [Proxy6](https://researched.xyz/en/promo/proxy6) | Proxy (static, shared) | `researchedxyz` | Discount -5% on all proxy types |
 | [Proxyline](https://researched.xyz/en/promo/proxyline) | Proxy (static, shared) | `researchedxyz` | Discount -10% on all proxy types |
 | [ProxySoxy](https://researched.xyz/en/promo/proxysoxy) | Proxy (shared) | `researchedxyz` | Discount -10% on all proxy types |
