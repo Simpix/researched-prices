@@ -16,7 +16,7 @@ This is a curated list, not the whole market. Providers were selected mostly for
 
 ## Promo codes
 
-Verified discount codes for the proxy services and antidetect browsers in this dataset (34 codes, last re-checked 2026-12-24; per-code check dates are in `data/promo-codes.csv`). They are researched.xyz partner codes: enter the code at the provider checkout to get the stated discount. Live list: [researched.xyz/en/promo](https://researched.xyz/en/promo). Machine-readable: [data/promo-codes.csv](data/promo-codes.csv), also on [Hugging Face](https://huggingface.co/datasets/researchedxyz/proxy-and-antidetect-promo-codes-2026) and [Kaggle](https://www.kaggle.com/datasets/researchedxyz/proxy-and-antidetect-promo-codes-2026).
+Verified discount codes for the proxy services and antidetect browsers in this dataset (33 codes, last re-checked 2026-12-24; per-code check dates are in `data/promo-codes.csv`). They are researched.xyz partner codes: enter the code at the provider checkout to get the stated discount. Live list: [researched.xyz/en/promo](https://researched.xyz/en/promo). Machine-readable: [data/promo-codes.csv](data/promo-codes.csv), also on [Hugging Face](https://huggingface.co/datasets/researchedxyz/proxy-and-antidetect-promo-codes-2026) and [Kaggle](https://www.kaggle.com/datasets/researchedxyz/proxy-and-antidetect-promo-codes-2026).
 
 | Service | Category | Promo code | Discount |
 |---|---|---|---|
@@ -37,7 +37,6 @@ Verified discount codes for the proxy services and antidetect browsers in this d
 | [Frigate-Proxy](https://researched.xyz/en/promo/frigate-proxy) | Proxy (static, mobile, shared) | `researchedxyz` | Discount -10% on all proxy types |
 | [IPRoyal](https://researched.xyz/en/promo/iproyal) | Proxy (static, residential, mobile) | `researchedxyz10` | Discount -10% on all proxy types |
 | [LTEBoost](https://researched.xyz/en/promo/lteboost) | Proxy (residential, mobile, shared) | `researchedxyz` | Discount -5% on all proxy types |
-| [MangoProxy](https://researched.xyz/en/promo/mangoproxy) | Proxy (static, residential, mobile) | `RESEARCHED` | Special price $2/GB for 100-500GB purchase (-60% off base rate) |
 | [Mobileproxy.space](https://researched.xyz/en/promo/mobileproxy) | Proxy (residential, mobile) | `researchedxyz` | Discount -20% on all proxy types |
 | [NodeMaven](https://researched.xyz/en/promo/nodemaven) | Proxy (static, residential, mobile) | `RESEARCHEDXYZ` | +2 GB of free traffic on proxy plans (residential, mobile, and ISP), except trial |
 | [Proxy-Seller](https://researched.xyz/en/promo/proxy-seller) | Proxy (static, residential, mobile, shared) | `researched` | Discount -15% on IPv4, IPv6 and ISP proxies and -10% on residential and mobile proxies |
