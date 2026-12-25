@@ -20,7 +20,7 @@ Verified discount codes for the proxy services and antidetect browsers in this d
 
 | Service | Category | Promo code | Discount |
 |---|---|---|---|
-| [AdsPower](https://researched.xyz/en/promo/adspower) | Antidetect browser | `researched` | Discount -25% on all plans |
+| [AdsPower](https://researched.xyz/en/promo/adspower) | Antidetect browser | `researched` | Discount -10% on 1 mo and -50% on 12 mo (3 mo: 20%, 6 mo: 25%, 1 mo renewal: 5%), plus 20 free profiles for 7 days via our link until 2027-03-24 |
 | [AntBrowser](https://researched.xyz/en/promo/antbrowser) | Antidetect browser | `ResearchedXYZ` | With promo code you get free access to antidetect for 7 days |
 | [BitBrowser](https://researched.xyz/en/promo/bitbrowser) | Antidetect browser | `researchedxyz` | Discount -10% on all plans |
 | [Dolphin Anty](https://researched.xyz/en/promo/dolphin-anty) | Antidetect browser | `researched` | Discount -20% on all plans |
