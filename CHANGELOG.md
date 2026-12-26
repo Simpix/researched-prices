@@ -2,6 +2,14 @@
 
 Published files are not edited after release. A correction ships as a new release and is listed here.
 
+## v2026.12.1 - 2026-12-26
+
+Major global expansion adding 14 Western/global VPS providers (plus direct Hetzner CX/CAX/CPX/CCX lineup) and 13 Western/budget proxy providers, verified live on 2026-12-26.
+
+- `data/vps-plans.csv`: 4,964 rows (1,371 distinct provider/spec/price combinations, 41 providers, 45 countries). Replaced partial Hetzner with full live CX/CAX/CPX/CCX lineup (66 rows) and added Linode/Akamai Cloud (120 rows, 15 countries incl. Brazil +40% & Indonesia +20%), DigitalOcean (232 rows, 8 countries), Contabo direct (54 rows, 7 countries/9 regions), Hostinger (40 rows, 9 countries incl. Brazil & Lithuania), AWS Lightsail (133 rows, 17 countries/19 regions), RackNerd (84 rows, 5 countries), Scaleway (111 rows, 4 countries incl. Milan), Oracle Cloud OCI (390 rows, 26 countries incl. Always Free notes), Kamatera (98 rows, 14 countries), IONOS (16 rows, 4 countries), Leaseweb (60 rows, 8 countries), BuyVM/FranTech (44 rows, US & CH, out-of-stock marked honestly), HostHatch (192 rows, 14 countries), and GreenCloud (150 rows, 10 countries). Added `Pricing notes` and `Availability` columns.
+- `data/proxy-prices.csv`: 2,205 rows (140 product lines, 43 active brands, 166 countries, 2,138 country-level rows). Added Decodo (formerly Smartproxy), Bright Data, Oxylabs (149 DC + 29 ISP countries), DataImpulse ($1/GB), NetNut (live on netnut.ai after netnut.io seizure), Evomi ($0.99/GB Core Residential), ProxyEmpire (24 ISP + 4 Dedicated Mobile countries), MarsProxies (65 DC + 45 ISP + 32 Dedicated Mobile countries), Rayobyte (28 per-country DC + 6 ISP), Massive, Proxy-Cheap (77 ISP + 71 DC + 26 Dedicated Mobile countries via live REST API), PacketStream ($1/GB), and Infatica (36 DC + 27 ISP).
+- `datapackage.json`, `README.md`, `CITATION.cff`, `.zenodo.json`: updated counts, regional medians, caveats, and SHA-256 checksums.
+
 ## v2026.12 - 2026-12-25
 
 Full per-country live re-check of all VPS and proxy providers for the interactive Price Atlas (`/atlas`). Same files and columns as v2026.10.1.

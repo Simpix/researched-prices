@@ -2,16 +2,16 @@
 
 ![researched.xyz price dataset](assets/cover.png)
 
-Open dataset of public list prices for VPS/VDS hosting and paid proxies: 3,224 VPS plan-country rows (1,056 distinct provider/spec/price combinations, 27 providers, 37 countries) and 1,496 proxy price rows (88 product lines, 30 active brands, 4 proxy types, 124 countries). Prices are as published on each provider's own pricing page on 2026-12-25 (with two anti-bot-gated proxy brands preserved from 2026-12-24). Two CSV files, CC BY 4.0.
+Open dataset of public list prices for VPS/VDS hosting and paid proxies: 4,964 VPS plan-country rows (1,371 distinct provider/spec/price combinations, 41 providers, 45 countries) and 2,205 proxy price rows (140 product lines, 43 active brands, 4 proxy types, 166 countries). Prices are verified live from providers' official pricing pages and public APIs on 2026-12-24 to 2026-12-26. Two CSV files, CC BY 4.0.
 
-The always-current version lives at [researched.xyz/en/vps](https://researched.xyz/en/vps), [researched.xyz/atlas](https://researched.xyz/atlas) and the proxy pages on the same site ([static](https://researched.xyz/en/proxy-static), [residential](https://researched.xyz/en/proxy-residential), [mobile](https://researched.xyz/en/proxy-mobile), [shared](https://researched.xyz/en/proxy-shared)). This repository is the downloadable, citable, dated snapshot of the same data (release `v2026.12`: full per-country re-check in December 2026, same columns as `v2026.10.1`; see [CHANGELOG.md](CHANGELOG.md)).
+The always-current version lives at [researched.xyz/en/vps](https://researched.xyz/en/vps), [researched.xyz/atlas](https://researched.xyz/atlas) and the proxy pages on the same site ([static](https://researched.xyz/en/proxy-static), [residential](https://researched.xyz/en/proxy-residential), [mobile](https://researched.xyz/en/proxy-mobile), [shared](https://researched.xyz/en/proxy-shared)). This repository is the downloadable, citable, dated snapshot of the same data (release `v2026.12.1`: full global expansion across 41 VPS providers and 43 proxy brands in December 2026; see [CHANGELOG.md](CHANGELOG.md)).
 
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23266589.svg)](https://doi.org/10.5281/zenodo.23266589)
 
 **Mirrors:** [Kaggle](https://www.kaggle.com/datasets/researchedxyz/vps-and-proxy-list-prices-2026) · [Hugging Face](https://huggingface.co/datasets/researchedxyz/vps-and-proxy-list-prices-2026) · [Zenodo](https://doi.org/10.5281/zenodo.23266589). Related: [proxy and antidetect promo codes](https://huggingface.co/datasets/researchedxyz/proxy-and-antidetect-promo-codes-2026).
 
-This is a curated list, not the whole market. Providers were selected mostly for relevance to Russian-speaking buyers alongside major international hosts (Vultr, OVHcloud, Hetzner, Cherry Servers, netcup, HOSTKEY). DigitalOcean, direct Contabo, Linode/Akamai and RackNerd are not included (see [Caveats](#caveats)).
+This is a curated global catalog spanning major Western clouds (Hetzner, Linode/Akamai, DigitalOcean, Contabo, Hostinger, AWS Lightsail, Oracle Cloud, Scaleway, Vultr, OVHcloud, Kamatera, IONOS, Leaseweb, RackNerd, HostHatch, GreenCloud, BuyVM) and global proxy networks (Decodo, Bright Data, Oxylabs, DataImpulse, Evomi, ProxyEmpire, MarsProxies, Rayobyte, Proxy-Cheap, PacketStream, Infatica, Massive, NetNut) alongside CIS/European providers (see [Caveats](#caveats)).
 
 
 ## Promo codes
@@ -57,20 +57,20 @@ Verified discount codes for the proxy services and antidetect browsers in this d
 
 ## Headline numbers
 
-The VPS figures below collapse `vps-plans.csv` on provider, specs, original price and currency (1,056 distinct provider/spec/price combinations across 3,224 plan-country rows):
+The VPS figures below collapse `vps-plans.csv` on provider, specs, original price and currency (1,371 distinct provider/spec/price combinations across 4,964 plan-country rows):
 
-- 3,224 VPS plan-country rows (1,056 distinct provider/spec/price combinations, 27 providers, 37 countries); overall median list price 42.94 USD/month (25th percentile 17.02, 75th percentile 132.01).
-- Entry-size combinations (1-2 full vCPU and 1-2 GB RAM): 167 combinations from 22 providers, median 9.48 USD/month (25th to 75th percentile 6.28 to 18.00), lowest 1.82.
+- 4,964 VPS plan-country rows (1,371 distinct provider/spec/price combinations, 41 providers, 45 countries); overall median list price 40.00 USD/month (25th percentile 15.34, 75th percentile 105.69).
+- Entry-size combinations (1-2 full vCPU and 1-2 GB RAM): 223 combinations from 33 providers, median 9.61 USD/month (25th to 75th percentile 6.00 to 17.55), lowest 0.47.
 - Median entry-size price by region. A plan sold in several regions counts in each.
 
 | Region | Combinations | Entry-size | Median entry-size, USD/month |
 | --- | --- | --- | --- |
-| Russia | 317 | 74 | 8.72 |
-| Europe (18 countries) | 504 | 67 | 8.54 |
-| USA | 221 | 28 | 11.00 |
-| Asia (Hong Kong, India, Japan, Singapore, South Korea) | 195 | 20 | 9.65 |
+| Russia | 317 | 74 | 8.71 |
+| Europe (20 countries) | 704 | 109 | 9.07 |
+| USA | 369 | 67 | 11.62 |
+| Asia (8 countries) | 334 | 51 | 10.00 |
 
-- Proxies: 23 of 30 active brands publish per-country prices (1,463 country-level rows across 124 countries); the other brands have one price for all countries.
+- Proxies: 33 of 43 active brands publish per-country prices (2,138 country-level rows across 166 countries); residential rotating pools span $0.99/GB (Evomi Core) and $1.00/GB (DataImpulse, PacketStream) up to $12.00/GB.
 
 ## Grab the data
 
@@ -85,19 +85,19 @@ The VPS figures below collapse `vps-plans.csv` on provider, specs, original pric
 ```python
 import pandas as pd
 base = "https://raw.githubusercontent.com/Simpix/researched-prices/main/data/"
-vps = pd.read_csv(base + "vps-plans.csv")         # 3,224 rows = plan x country
+vps = pd.read_csv(base + "vps-plans.csv")         # 4,964 rows = plan x country
 spec = ["Provider", "vCPU", "RAM (GB)", "Disk (GB)", "Disk type", "Traffic (TB/month)",
         "Port (Mbps)", "Price (original)", "Currency"]
-offers = vps.drop_duplicates(spec)                 # 1,056 distinct provider/spec/price combinations
+offers = vps.drop_duplicates(spec)                 # 1,371 distinct provider/spec/price combinations
 entry = offers[offers["vCPU"].between(1, 2) & offers["RAM (GB)"].between(1, 2)
                & ~offers["Plan"].str.contains("% vCPU|10%", regex=True)]
-print(entry["Price (USD/month)"].median())         # 9.48 on these 167 combinations
+print(entry["Price (USD/month)"].median())         # 9.61 on these 223 combinations
 ```
 
 | File | Rows | Grain |
 | --- | --- | --- |
-| `vps-plans.csv` | 3,224 | one VPS plan x country (1,056 distinct combinations, 27 providers, 37 countries) |
-| `proxy-prices.csv` | 1,496 | one proxy product line x country where per-country prices exist (88 product lines, 30 active brands, 124 countries) |
+| `vps-plans.csv` | 4,964 | one VPS plan x country (1,371 distinct combinations, 41 providers, 45 countries) |
+| `proxy-prices.csv` | 2,205 | one proxy product line x country where per-country prices exist (140 product lines, 43 active brands, 166 countries) |
 
 ## Columns
 
@@ -170,7 +170,7 @@ Each row is one entry price in a fixed unit: static and shared static, 1 IP for 
 > [!WARNING]
 > These are list prices, not offers. Each price is the figure shown on the provider's page on `Checked on`. No discounts, coupons or tax adjustments are applied, and introductory and renewal prices are not separated: the source records hold one price per plan. Check `Pricing page` before relying on a number.
 
-- **Russian-market skew.** Many VPS providers in the sample serve Russian-speaking buyers alongside international providers (Vultr, OVHcloud, Hetzner, Cherry Servers, netcup, HOSTKEY). Not included: DigitalOcean, direct Contabo, RackNerd, Linode/Akamai, AWS, Google Cloud and Azure.
+- **Global + CIS coverage.** Includes major Western clouds (Hetzner, Linode/Akamai, DigitalOcean, Contabo, Hostinger, AWS Lightsail, Oracle Cloud, Scaleway, Vultr, OVHcloud, Kamatera, IONOS, Leaseweb, RackNerd, HostHatch, GreenCloud, BuyVM) alongside CIS/European providers. Google Cloud, Azure, UpCloud and Time4VPS (the last two WAF-blocked on 2026-12-26) are not included.
 - **Flat-price providers inflate country coverage.** Vultr sells the same plan in up to 20 countries (1,538 rows of 3,224), and OVHcloud sells across 19 countries. Rows per country show how many plans are listed there, not market depth.
 - **Data dates.** All 27 VPS providers were verified live on 2026-12-25. All active proxy brands were verified live on 2026-12-25 except two anti-bot-gated sites (`Frigate-Proxy` and `BeeProxies`), which retain their verified 2026-12-24 prices. Closed/removed brands (`Asocks`, `One Dash`) were dropped, and `Proxy.Monster` was added. See `Checked on`.
 - **Plans named PROMO.** 12 rows (10 offers) are named PROMO by the provider and may be time-limited. They set some of the lowest figures: the 1.77 USD entry-size minimum is a plan named `DE-PROMO`.
@@ -216,7 +216,7 @@ Releases are tagged `vYYYY.MM` (`vYYYY.MM.N` for a correction to a month's relea
 
 ## Кратко по-русски
 
-Два CSV с публичными ценами на VPS/VDS (3 224 строки: тариф × страна, 27 провайдеров, 37 стран) и прокси (1 496 строк: 88 линеек продуктов, 30 активных брендов, 124 страны). Те же данные питают интерактивный атлас [researched.xyz/atlas](https://researched.xyz/atlas). Версия v2026.12: полная перепроверка цен по странам в декабре 2026 года, колонки те же, что в v2026.10.1.
+Два CSV с публичными ценами на VPS/VDS (4 964 строк: тариф × страна, 41 провайдеров, 45 стран) и прокси (2 205 строк: 140 линеек продуктов, 43 активных брендов, 166 стран). Те же данные питают интерактивный атлас [researched.xyz/atlas](https://researched.xyz/atlas). Версия v2026.12.1: глобальное расширение в декабре 2026 года (добавлены западные облака и прокси-сети).
 
 - Даты проверки: все 27 VPS-провайдеров и 28 из 30 брендов прокси проверены вживую 25.12.2026; два сайта за антибот-защитой (`Frigate-Proxy`, `BeeProxies`) сохранены с датой проверки 24.12.2026. Закрытые/удалённые сервисы (`Asocks`, `One Dash`) убраны, добавлен `Proxy.Monster`.
 - Доллары: фиксированный курс ЦБ РФ на 25.12.2026, 82,0458 ₽ за $1 и 1,0678 $ за €1. Это не текущий курс.

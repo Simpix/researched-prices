@@ -1,7 +1,7 @@
 {
   "title": "VPS and proxy list prices by country, 2026-12 snapshot",
   "upload_type": "dataset",
-  "description": "<p>Public list prices of VPS/VDS hosting (3,224 plan-country rows, 27 providers, 37 countries) and paid proxies (1,496 rows, 30 active brands, 124 countries), taken from providers' own pricing pages on 2026-12-24 and 2026-12-25. Two CSV files with a source URL and an observation date on every row. RUB and EUR are converted to USD at a fixed Bank of Russia snapshot dated 2026-12-25.</p><p>Curated list; not the whole market. List prices only. The interactive Price Atlas lives at https://researched.xyz/atlas and the live catalog at https://researched.xyz/en/vps.</p>",
+  "description": "<p>Public list prices of VPS/VDS hosting (4,964 plan-country rows, 41 providers, 45 countries) and paid proxies (2,205 rows, 43 active brands, 166 countries), verified live from providers' official pricing pages and APIs on 2026-12-24 to 2026-12-26. Two CSV files with a source URL and an observation date on every row.</p><p>Curated global catalog spanning major Western clouds (Hetzner, Linode/Akamai, DigitalOcean, Contabo, Hostinger, AWS Lightsail, Oracle Cloud, Scaleway, Vultr, OVHcloud, Kamatera, IONOS, Leaseweb, RackNerd, HostHatch, GreenCloud, BuyVM) and proxy networks (Decodo, Bright Data, Oxylabs, DataImpulse, Evomi, ProxyEmpire, MarsProxies, Rayobyte, Proxy-Cheap, PacketStream, Infatica, Massive, NetNut) alongside CIS/European providers. The interactive Price Atlas lives at https://researched.xyz/atlas.</p>",
   "creators": [
     {
       "name": "researched.xyz"
@@ -10,7 +10,7 @@
   "access_right": "open",
   "license": "cc-by-4.0",
   "language": "eng",
-  "version": "v2026.12",
+  "version": "v2026.12.1",
   "keywords": [
     "vps",
     "hosting",
